@@ -1,0 +1,57 @@
+cursor-memory-bank/
+activeContext.md
+progress.md
+projectbrief.md
+productContext.md
+systemPatterns.md
+techContext.md
+tasks.md
+creative-*.md
+reflect-*.md
+archive-*.md
+.cursor/
+.claude/
+CLAUDE.md
+TECHNICAL_SPECIFICATION.md
+reflection.md
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Test/typing caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Local data and cache
+data/
+cache/
+
+# Editors/OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
